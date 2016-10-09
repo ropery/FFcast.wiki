@@ -1,3 +1,4 @@
+![](i/trimpad.gif)
 ![](i/square.png)
 ![](i/sxiv.gif)
 ![](i/listen.png)
