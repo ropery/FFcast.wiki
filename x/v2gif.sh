@@ -16,6 +16,6 @@ video_to_gif() {
 set -- "$1" "${1%.*}.gif"
 printf 'converting: %s ...' "$1" >&2
 video_to_gif "$@" &&
-printf '\rwritten to: %s\n' "$2" >&2
+printf '\r\e[Kwritten to: %s\n' "$2" >&2
 
 # vim:et:sw=4:ts=4:
