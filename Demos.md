@@ -4,5 +4,6 @@
 ![](i/listen.png)
 ![](i/trimcombo.gif)
 ![](i/slide.gif)
+![](i/vimfx.gif)
 ![](i/github.png)
 ![](i/nyancat.gif)
