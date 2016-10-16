@@ -45,3 +45,7 @@ Or more conveniently, use [v2gif.sh](x/v2gif.sh).
 Now we have the GIF, but what if you want to shave off some frames at the
 beginning or end, or to insert some other frames, or to slow down some
 frames, etc? The answer is to use `convert` or `gifsicle`. Go RTFM :)
+
+## See also
+
+- [GitLab Handbook: Making GIFs](https://about.gitlab.com/handbook/product/making-gifs/)
